@@ -14,9 +14,9 @@
 ## Skills
 
 - Backend: C#, .NET 8, ASP.NET Core, EF Core, MassTransit, RabbitMQ, REST APIs
-- Data: MongoDB, SQL Server, PostgreSQL, Redis
+- Data: MongoDB, SQL, PostgreSQL
 - Frontend: Angular, TypeScript
-- Quality: BenchmarkDotNet, NUnit, xUnit, profiling
+- Quality: BenchmarkDotNet, NUnit, profiling
 - AI: LLM tool calling, agent tooling
 
 ## Education
