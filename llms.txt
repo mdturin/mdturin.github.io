@@ -11,6 +11,10 @@
 - AI integration: C# tools that an in-product LLM agent calls; a Claude Code plugin (19 skills) for tracing features and taking performance fixes through spec, tests and pull request with human approval.
 - Angular + yFiles legal-entity org-chart designer, from rebuild to full product.
 
+## Projects
+
+- [InvoiceLint](https://github.com/mdturin/InvoiceLint): open-source .NET 10 validator for German e-invoices (XRechnung 3.0, UBL and CII). It runs KoSIT's own rule files through SaxonCS and matches the KoSIT validator on all 135 test files in CI. About 3 ms per invoice; ships as a library and a CLI.
+
 ## Skills
 
 - Backend: C#, .NET 8, ASP.NET Core, EF Core, MassTransit, RabbitMQ, REST APIs
