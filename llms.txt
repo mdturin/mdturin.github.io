@@ -14,6 +14,7 @@
 ## Projects
 
 - [InvoiceLint](https://github.com/mdturin/InvoiceLint): open-source .NET 10 validator for German e-invoices (XRechnung 3.0, UBL and CII). It runs KoSIT's own rule files through SaxonCS and matches the KoSIT validator on all 135 test files in CI. About 3 ms per invoice; ships as a library and a CLI.
+- [JobRadar](https://github.com/mdturin/JobRadar): cloud-native .NET system on .NET Aspire and Azure Functions that collects new .NET jobs in Germany every day from two public job APIs, dedupes them in SQL Server (race-safe), scores them against filters and sends matches to Telegram. 127 tests including an end-to-end Aspire test in CI; Azure deployment next.
 
 ## Skills
 

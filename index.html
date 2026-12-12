@@ -33,7 +33,7 @@
   "email": "mailto:mdmujahedulazad@gmail.com",
   "url": "https://mdturin.github.io/",
   "alumniOf": {"@type": "CollegeOrUniversity", "name": "Hajee Mohammad Danesh Science and Technology University"},
-  "knowsAbout": ["C#", ".NET", "ASP.NET Core", "Angular", "TypeScript", "MongoDB", "MassTransit", "Performance engineering", "Large language models", "Tax e-filing"],
+  "knowsAbout": ["C#", ".NET", "ASP.NET Core", "Angular", "TypeScript", "MongoDB", "MassTransit", "Azure Functions", "Performance engineering", "Large language models", "Tax e-filing"],
   "knowsLanguage": ["en", "bn", "de"],
   "sameAs": ["https://www.linkedin.com/in/mdturin", "https://github.com/mdturin", "https://codeforces.com/profile/__psy__cho", "https://leetcode.com/md_turin"]
 }
@@ -316,6 +316,11 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--rule); display: flex;
             <h3>InvoiceLint <span class="arrow" aria-hidden="true">↗</span></h3>
             <p>Open-source validator for German e-invoices (XRechnung 3.0, UBL and CII). It runs KoSIT's own rule files through SaxonCS and matches the KoSIT validator on all 135 test files in CI. About 3 ms per invoice; ships as a library and a CLI.</p>
             <span class="stack">.NET 10 · SaxonCS · xUnit · BenchmarkDotNet</span>
+          </a>
+          <a class="project featured" href="https://github.com/mdturin/JobRadar">
+            <h3>JobRadar <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>Cloud-native system that collects new .NET jobs in Germany every day. A timer Function pulls two public job APIs onto a Storage queue; a queue Function dedupes in SQL Server (race-safe, one alert per job), scores each job and sends matches to Telegram. 127 tests, including an end-to-end Aspire test in CI. Azure deployment comes next.</p>
+            <span class="stack">.NET Aspire · Azure Functions · SQL Server · OpenTelemetry</span>
           </a>
           <a class="project" href="https://github.com/mdturin/PersonalFinanceManager">
             <h3>PersonalFinanceManager <span class="arrow" aria-hidden="true">↗</span></h3>
