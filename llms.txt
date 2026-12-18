@@ -26,7 +26,7 @@
 
 ## Education
 
-- B.Sc. Engineering, Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Bangladesh (2016 to 2022)
+- B.Sc. Engineering, Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Bangladesh (2016 to 2022). Final-year project: exam management system with face recognition to detect cheating.
 
 ## Competitive programming
 
