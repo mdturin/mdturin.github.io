@@ -5,7 +5,7 @@
 ## Current role
 
 - Software Engineer, Orbitax (Jun 2024 to now). Associate Software Engineer, Orbitax (Oct 2022 to May 2024).
-- Performance: cut a 2,000-entity data import from 250 s to 56 s (77% faster). 46 fixes across 6 modules, covered by 320 new unit tests; the performance fixes carry before/after measurements. Timings are from benchmarks, not production monitoring.
+- Performance: cut a 2,000-entity data import from 250 s to 56 s (77% faster). 71 fixes across 12 feature areas, covered by 400+ new unit tests; the performance fixes carry before/after measurements. Timings are from benchmarks, not production monitoring.
 - Country-by-Country tax e-filing for 8 jurisdictions (Germany, Netherlands, UK, Ireland, Australia, Hong Kong, Singapore, Cayman Islands), with XSD and Schematron validation. US Forms 8990/8991.
 - Data pipelines with MassTransit saga state machines; an Excel/CSV reader that handles 95k rows in about 1.2 s.
 - AI integration: C# tools that an in-product LLM agent calls; a Claude Code plugin (19 skills) for tracing features and taking performance fixes through spec, tests and pull request with human approval.
