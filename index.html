@@ -213,6 +213,8 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--rule); display: flex;
 /* Featured projects: text + a small architecture flow */
 .project.featured { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0.6rem 2rem; align-items: start; }
 .project.featured > .stack { align-self: end; }
+.project .install { display: block; margin-top: 0.75rem; padding: 0.5rem 0.7rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink); background: var(--accent-soft); border-left: 2px solid var(--accent); overflow-wrap: anywhere; }
+.project .install span { color: var(--muted); }
 .project.featured > h3, .project.featured > p, .project.featured > .stack { grid-column: 1; }
 .project.featured > .flow { grid-column: 2; grid-row: 1 / 4; }
 .flow { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; counter-reset: step; font-family: var(--mono); font-size: 0.75rem; }
@@ -411,8 +413,8 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--rule); display: flex;
         <div class="projects">
           <a class="project featured" href="https://github.com/mdturin/InvoiceLint">
             <h3>InvoiceLint <span class="arrow" aria-hidden="true">↗</span></h3>
-            <p>Open-source validator for German e-invoices (XRechnung 3.0, UBL and CII). It runs KoSIT's own rule files through SaxonCS and matches the KoSIT validator on all 135 test files in CI. About 3 ms per invoice; ships as a library and a CLI.</p>
-            <span class="stack">.NET 10 · SaxonCS · xUnit · BenchmarkDotNet</span>
+            <p>Open-source validator for German e-invoices (XRechnung 3.0, UBL and CII). It runs KoSIT's own rule files through SaxonCS and matches the KoSIT validator on all 135 test files in CI. About 3 ms per invoice. Published on NuGet as a library and a CLI tool:<code class="install"><span aria-hidden="true">$ </span>dotnet tool install -g Mdturin.InvoiceLint.Cli</code></p>
+            <span class="stack">.NET 10 · SaxonCS · xUnit · BenchmarkDotNet · NuGet</span>
             <ol class="flow" aria-label="How InvoiceLint checks an invoice">
               <li>XRechnung invoice<small>UBL or CII XML</small></li>
               <li>XSD schema check</li>
